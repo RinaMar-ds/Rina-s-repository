@@ -1,6 +1,10 @@
 why in master3
 why
 why
+<<<<<<< HEAD
 line in feature1
+=======
+change in newf2
+>>>>>>> newf2
 2line in master
 hahahahh in master
